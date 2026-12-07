@@ -1,4 +1,4 @@
-# SIG 2000 — Importação de pedidos B2B com reserva de estoque
+# SIG-2000 - Importação de pedidos B2B com reserva de estoque.
 
 Aplicação desktop em **Delphi 12 (VCL)** com banco **Firebird**. Ela importa pedidos do portal B2B (DummyJSON), valida cadastro e estoque, reserva o saldo de forma atômica e mantém o histórico de tentativas com reprocessamento. A especificação completa está em [Desafio técnico SIG-2000](https://github.com/araujor82/SIG-2000).
 
