@@ -1,0 +1,30 @@
+; Configuração do SIG2000. Caminhos relativos partem da pasta do executável.
+; Modelo versionado. Copie para SIG2000.ini (ou abra a aplicação, que pede as senhas) e informe as senhas localmente.
+; O SIG2000.ini real fica fora do repositório (.gitignore).
+[Banco]
+Servidor=localhost
+Porta=3050
+Arquivo=..\banco\SIG2000.FDB
+Usuario=SYSDBA
+Senha=
+Charset=WIN1252
+; Biblioteca cliente do Firebird (32 bits, mesma arquitetura do executável)
+BibliotecaCliente=fbclient.dll
+; Tempo máximo (s) que uma transação espera por um registro bloqueado por outra instância
+LockTimeoutSeg=30
+
+[Portal]
+UrlBase=https://dummyjson.com
+Usuario=emilys
+Senha=
+TimeoutMs=15000
+
+[Simulacao]
+; Quando ativa, pedidos com arquivo simulacao\pedido_<numero>.json usam a resposta simulada;
+; os demais números consultam a API real.
+Ativa=1
+Pasta=simulacao
+
+[Testes]
+; Pausa (ms) entre a gravação da venda e o commit, para demonstrar concorrência (CA12/CA13/CA14).
+AtrasoAntesCommitMs=0

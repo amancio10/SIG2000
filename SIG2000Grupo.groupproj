@@ -1,0 +1,48 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{F1B7C2D4-6A3E-4B9F-8C21-0E5D7A9B3C64}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="src\SIG2000.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="tests\SIG2000Testes.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="SIG2000">
+        <MSBuild Projects="src\SIG2000.dproj"/>
+    </Target>
+    <Target Name="SIG2000:Clean">
+        <MSBuild Projects="src\SIG2000.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="SIG2000:Make">
+        <MSBuild Projects="src\SIG2000.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="SIG2000Testes">
+        <MSBuild Projects="tests\SIG2000Testes.dproj"/>
+    </Target>
+    <Target Name="SIG2000Testes:Clean">
+        <MSBuild Projects="tests\SIG2000Testes.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="SIG2000Testes:Make">
+        <MSBuild Projects="tests\SIG2000Testes.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="SIG2000;SIG2000Testes"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="SIG2000:Clean;SIG2000Testes:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="SIG2000:Make;SIG2000Testes:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

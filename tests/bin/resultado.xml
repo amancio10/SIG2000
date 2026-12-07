@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<test-results name="C:\Users\thiag\OneDrive\Documentos\GitHub\SIG-2000\tests\bin\SIG2000Testes.exe" total="42" errors="0" failures="0" ignored="0" inconclusive="0" not-run="0" skipped="0" invalid="0" date="2026-12-07" time="11:18:34">
+  <culture-info current-culture="en" current-uiculture="en" />
+  <test-suite type="Assembly" name="SIG2000Testes.exe" executed="true" result="Success" success="True" time="8.521" asserts="0">
+    <results>
+        <test-suite type="Namespace" name="Testes" executed="true" result="Success" success="True" time="8.521" asserts="0" >
+          <results>
+              <test-suite type="Fixture" name="TTestesAceite" executed="True" result="Success" success="True" time="0.807" >
+                <results>
+                  <test-case name="CA01_EstoqueInsuficienteSemGravarNada" executed="True" result="Success" success="True" time="0.068" asserts="0" />
+                  <test-case name="CA02_EntradaDeDuasUnidades" executed="True" result="Success" success="True" time="0.027" asserts="0" />
+                  <test-case name="CA03_TentarNovamenteImporta" executed="True" result="Success" success="True" time="0.153" asserts="0" />
+                  <test-case name="CA04_PedidoConfereComOPortal" executed="True" result="Success" success="True" time="0.006" asserts="0" />
+                  <test-case name="CA05_MesmoNumeroJaImportado" executed="True" result="Success" success="True" time="0.025" asserts="0" />
+                  <test-case name="CA06_SaidaRecusadaEDepoisEfetivada" executed="True" result="Success" success="True" time="0.020" asserts="0" />
+                  <test-case name="CA07_DadosPersistidos" executed="True" result="Success" success="True" time="0.018" asserts="0" />
+                </results>
+              </test-suite>
+              <test-suite type="Fixture" name="TTestesConcorrencia" executed="True" result="Success" success="True" time="5.509" >
+                <results>
+                  <test-case name="CA12_DuasVendasDisputamOMesmoSaldo" executed="True" result="Success" success="True" time="1.582" asserts="0" />
+                  <test-case name="CA13_MesmoPedidoEmDuasInstancias" executed="True" result="Success" success="True" time="1.585" asserts="0" />
+                  <test-case name="CA14_SaidaDuranteReservaDeOutraInstancia" executed="True" result="Success" success="True" time="2.044" asserts="0" />
+                </results>
+              </test-suite>
+              <test-suite type="Fixture" name="TTestesFalhas" executed="True" result="Success" success="True" time="2.172" >
+                <results>
+                  <test-case name="CA08a_RenovacaoAceitaMesmaTentativaImporta" executed="True" result="Success" success="True" time="0.037" asserts="0" />
+                  <test-case name="CA08b_RenovacaoRecusadaNaoGravaNada" executed="True" result="Success" success="True" time="0.023" asserts="0" />
+                  <test-case name="CA09a_PedidoNaoEncontrado" executed="True" result="Success" success="True" time="0.018" asserts="0" />
+                  <test-case name="CA09b_ApiIndisponivel" executed="True" result="Success" success="True" time="0.017" asserts="0" />
+                  <test-case name="CA10a_ProdutoSemCadastroRejeitaOPedidoInteiro" executed="True" result="Success" success="True" time="0.071" asserts="0" />
+                  <test-case name="CA10b_ProdutoCadastradoTentarNovamenteImporta" executed="True" result="Success" success="True" time="0.310" asserts="0" />
+                  <test-case name="CA10c_ClienteSemCadastroRejeita" executed="True" result="Success" success="True" time="0.102" asserts="0" />
+                  <test-case name="CA10d_e_f_CadastrarClienteDuplicidadeETentarNovamente" executed="True" result="Success" success="True" time="0.165" asserts="0" />
+                  <test-case name="CA11_FalhaNoSegundoItemDesfazTudo" executed="True" result="Success" success="True" time="0.315" asserts="0" />
+                  <test-case name="TokensESenhaNaoAparecemNoHistorico" executed="True" result="Success" success="True" time="0.092" asserts="0" />
+                </results>
+              </test-suite>
+              <test-suite type="Namespace" name="Unitarios" executed="true" result="Success" success="True" time="0.023" asserts="0" >
+                <results>
+                    <test-suite type="Fixture" name="TTestesConversao" executed="True" result="Success" success="True" time="0.005" >
+                      <results>
+                        <test-case name="ArredondarMoeda_MeioParaCima" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="ArredondarMoeda_Negativos" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="JsonParaMoeda_PreservaODecimalDoTexto" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="JsonParaMoeda_RecusaValorNaoNumerico" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="LimitarTexto_CortaComReticencias" executed="True" result="Success" success="True" time="0.001" asserts="0" />
+                        <test-case name="TextoEmUmaLinha_JuntaAsLinhas" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                      </results>
+                    </test-suite>
+                    <test-suite type="Fixture" name="TTestesProtocoloPortal" executed="True" result="Success" success="True" time="0.015" >
+                      <results>
+                        <test-case name="Sucesso_LoginEBuscaComToken" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="Sucesso_LeItensComValoresExatos" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="Sessao_ReaproveitadaEntreConsultas" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="CA08a_401_RenovaERepeteUmaUnicaVez" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="CA08b_401_RenovacaoRecusada" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="Repeticao_Com401_NaoTentaDeNovo" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="LoginRecusado" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="CA09a_404_NaoEncontrado" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="CA09b_503_FalhaApi" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="SemResposta_FalhaApi" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="RespostaInvalida_FalhaApi" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="PedidoDiferenteDoSolicitado_FalhaApi" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                      </results>
+                    </test-suite>
+                    <test-suite type="Fixture" name="TTestesStatus" executed="True" result="Success" success="True" time="0.002" >
+                      <results>
+                        <test-case name="Codigos_IdaEVolta" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="DeCodigo_RecusaCodigoDesconhecido" executed="True" result="Success" success="True" time="0.002" asserts="0" />
+                        <test-case name="PermiteReprocessar_SoFalhasERejeicoes" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                        <test-case name="ClienteAusente_LidoDaMensagem" executed="True" result="Success" success="True" time="0.000" asserts="0" />
+                      </results>
+                    </test-suite>
+                </results>
+              </test-suite>
+          </results>
+        </test-suite>
+    </results>
+  </test-suite>
+</test-results>

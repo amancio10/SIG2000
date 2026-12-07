@@ -1,0 +1,11 @@
+{
+  "descricao": "CA13 - o mesmo numero importado por duas instancias ao mesmo tempo (saldo para duas copias).",
+  "busca": [200],
+  "carrinho": {
+    "id": 9131, "userId": 6, "totalProducts": 2, "totalQuantity": 3,
+    "products": [
+      { "id": 104, "title": "Apple iPhone Charger", "price": 19.99, "quantity": 2, "total": 39.98, "discountPercentage": 5.5, "discountedTotal": 37.78 },
+      { "id": 104, "title": "Apple iPhone Charger", "price": 19.99, "quantity": 1, "total": 19.99, "discountPercentage": 0, "discountedTotal": 19.99 }
+    ]
+  }
+}

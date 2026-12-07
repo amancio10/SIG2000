@@ -1,0 +1,11 @@
+{
+  "descricao": "CA10a/CA10b - cliente cadastrado, um produto conhecido com saldo e o produto externo 9999 ausente.",
+  "busca": [200],
+  "carrinho": {
+    "id": 9101, "userId": 2, "totalProducts": 2, "totalQuantity": 3,
+    "products": [
+      { "id": 113, "title": "Generic Motorcycle", "price": 3999.99, "quantity": 1, "total": 3999.99, "discountPercentage": 10, "discountedTotal": 3599.99 },
+      { "id": 9999, "title": "Produto sem cadastro", "price": 12.5, "quantity": 2, "total": 25, "discountPercentage": 4, "discountedTotal": 24 }
+    ]
+  }
+}

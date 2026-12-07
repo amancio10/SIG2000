@@ -1,0 +1,11 @@
+{
+  "descricao": "CA11 - pedido novo com dois itens; use sql/testes/ca11_ativar_falha.sql para falhar o segundo item.",
+  "busca": [200],
+  "carrinho": {
+    "id": 9111, "userId": 3, "totalProducts": 2, "totalQuantity": 2,
+    "products": [
+      { "id": 113, "title": "Generic Motorcycle", "price": 3999.99, "quantity": 1, "total": 3999.99, "discountPercentage": 0, "discountedTotal": 3999.99 },
+      { "id": 122, "title": "iPhone 6", "price": 299.99, "quantity": 1, "total": 299.99, "discountPercentage": 0, "discountedTotal": 299.99 }
+    ]
+  }
+}

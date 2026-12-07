@@ -79,3 +79,19 @@ __recovery/
 
 # Boss dependency manager vendor folder https://github.com/HashLoad/boss
 modules/
+
+# SIG2000: saídas de compilação e banco do roteiro de testes
+src/dcu/
+tests/dcu/
+
+# Pastas bin (aplicação e testes): versionadas, exceto o que é gerado ou local
+!bin/**
+!tests/bin/**
+# Executáveis: gerados ao compilar
+bin/*.exe
+tests/bin/*.exe
+# Banco de testes: recriado a cada execução dos testes
+tests/bin/*.FDB
+# Configuração local com senhas: versionar só os modelos *.ini.exemplo
+bin/*.ini
+tests/bin/*.ini

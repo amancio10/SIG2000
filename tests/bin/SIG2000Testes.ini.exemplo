@@ -1,0 +1,25 @@
+﻿; Configuração dos testes DUnitX. Banco exclusivo, recriado a cada execução.
+; Modelo versionado. Copie para SIG2000Testes.ini e informe as senhas localmente (o .ini real fica fora do repositório).
+[Banco]
+Servidor=localhost
+Porta=3050
+Arquivo=SIG2000_TESTES.FDB
+Usuario=SYSDBA
+Senha=
+Charset=WIN1252
+BibliotecaCliente=..\..\bin\fbclient.dll
+LockTimeoutSeg=30
+
+[Portal]
+UrlBase=https://dummyjson.com
+Usuario=emilys
+Senha=
+TimeoutMs=15000
+
+[Simulacao]
+Ativa=1
+; Cenários próprios dos testes (pedido 1 offline) e os da aplicação
+Pasta=..\simulacao;..\..\bin\simulacao
+
+[Testes]
+AtrasoAntesCommitMs=0

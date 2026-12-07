@@ -1,0 +1,10 @@
+{
+  "descricao": "CA10c/CA10f - cliente externo 9999 sem cadastro e uma unidade do produto externo 113.",
+  "busca": [200],
+  "carrinho": {
+    "id": 9103, "userId": 9999, "totalProducts": 1, "totalQuantity": 1,
+    "products": [
+      { "id": 113, "title": "Generic Motorcycle", "price": 3999.99, "quantity": 1, "total": 3999.99, "discountPercentage": 0, "discountedTotal": 3999.99 }
+    ]
+  }
+}

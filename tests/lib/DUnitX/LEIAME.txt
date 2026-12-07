@@ -1,0 +1,3 @@
+DUnitX (https://github.com/VSoftTechnologies/DUnitX), commit c5989ff.
+Incluído no repositório porque a instalação do Delphi não traz o DUnitX para Win32.
+Licença: Apache 2.0 (LICENSE.txt).

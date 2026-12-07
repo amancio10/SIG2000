@@ -1,0 +1,10 @@
+{
+  "descricao": "CA14 - outra instancia reserva quatro unidades do produto externo 86 (interno 2086).",
+  "busca": [200],
+  "carrinho": {
+    "id": 9141, "userId": 7, "totalProducts": 1, "totalQuantity": 4,
+    "products": [
+      { "id": 86, "title": "Man Short Sleeve Shirt", "price": 19.99, "quantity": 4, "total": 79.96, "discountPercentage": 0, "discountedTotal": 79.96 }
+    ]
+  }
+}

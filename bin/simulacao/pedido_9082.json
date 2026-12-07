@@ -1,0 +1,12 @@
+{
+  "descricao": "CA08b - a busca recebe 401 e a renovacao da sessao e recusada.",
+  "login": 200,
+  "refresh": 401,
+  "busca": [401],
+  "carrinho": {
+    "id": 9082, "userId": 2, "totalProducts": 1, "totalQuantity": 1,
+    "products": [
+      { "id": 113, "title": "Generic Motorcycle", "price": 3999.99, "quantity": 1, "total": 3999.99, "discountPercentage": 10, "discountedTotal": 3599.99 }
+    ]
+  }
+}

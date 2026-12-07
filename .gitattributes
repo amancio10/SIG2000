@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Fontes e projetos Delphi: o RAD Studio exige CRLF no disco
+*.pas       text eol=crlf
+*.dfm       text eol=crlf
+*.dpr       text eol=crlf
+*.dproj     text eol=crlf
+*.groupproj text eol=crlf
+*.inc       text eol=crlf
